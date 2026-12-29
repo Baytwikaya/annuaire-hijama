@@ -1,269 +1,269 @@
 {
-  "generatedAt": "2026-12-28",
+  "generatedAt": "2026-12-29",
   "urls": [
     {
       "loc": "https://hijama.site/",
-      "lastmod": "2026-12-28",
-      "hash": "49887ba9e3747271",
+      "lastmod": "2026-12-29",
+      "hash": "c508ba4983c0ae3a",
       "changefreq": "daily",
       "priority": 1
     },
     {
       "loc": "https://hijama.site/centres/",
-      "lastmod": "2026-12-28",
-      "hash": "c37030baa235ac8a",
+      "lastmod": "2026-12-29",
+      "hash": "06e43d499f259a11",
       "changefreq": "weekly",
       "priority": 0.8
     },
     {
       "loc": "https://hijama.site/villes/",
-      "lastmod": "2026-12-28",
-      "hash": "e1667d252d07d950",
+      "lastmod": "2026-12-29",
+      "hash": "8c3ecb574fe19ea6",
       "changefreq": "weekly",
       "priority": 0.8
     },
     {
       "loc": "https://hijama.site/guides/",
-      "lastmod": "2026-12-28",
-      "hash": "a2ceec64ce32407e",
+      "lastmod": "2026-12-29",
+      "hash": "511f509b9b520ea2",
       "changefreq": "weekly",
       "priority": 0.8
     },
     {
       "loc": "https://hijama.site/inscription/",
-      "lastmod": "2026-12-28",
-      "hash": "731a5ee68730a971",
+      "lastmod": "2026-12-29",
+      "hash": "5390da4b5ea5969a",
       "changefreq": "monthly",
       "priority": 0.5
     },
     {
       "loc": "https://hijama.site/verification/",
-      "lastmod": "2026-12-28",
-      "hash": "090b9871f084a837",
+      "lastmod": "2026-12-29",
+      "hash": "c7fb1262a7875946",
       "changefreq": "monthly",
       "priority": 0.5
     },
     {
       "loc": "https://hijama.site/guide/choisir-centre-hijama/",
-      "lastmod": "2026-12-28",
-      "hash": "b9edaecbd3e08a03",
+      "lastmod": "2026-12-29",
+      "hash": "4a44f6464fcb3411",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/guide/hygiene-securite-hijama/",
-      "lastmod": "2026-12-28",
-      "hash": "68e61b379ff2763e",
+      "lastmod": "2026-12-29",
+      "hash": "5dfb6be9802c261a",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/guide/premiere-seance-hijama/",
-      "lastmod": "2026-12-28",
-      "hash": "254502e9043a5ad5",
+      "lastmod": "2026-12-29",
+      "hash": "f6d9f65aa483c182",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/guide/questions-frequentes-hijama/",
-      "lastmod": "2026-12-28",
-      "hash": "79637ed24bff1ad6",
+      "lastmod": "2026-12-29",
+      "hash": "0902aef019d148d3",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/centre/bayt-wikaya-casablanca/",
-      "lastmod": "2026-12-28",
-      "hash": "d4a4f9557c13ccf6",
+      "lastmod": "2026-12-29",
+      "hash": "8cc0e9141564abaf",
       "changefreq": "weekly",
       "priority": 0.9
     },
     {
       "loc": "https://hijama.site/service/bayt-wikaya-casablanca/0/",
-      "lastmod": "2026-12-28",
-      "hash": "74cb493e7e60f53a",
+      "lastmod": "2026-12-29",
+      "hash": "62547f047a0b0858",
       "changefreq": "monthly",
       "priority": 0.6
     },
     {
       "loc": "https://hijama.site/service/bayt-wikaya-casablanca/1/",
-      "lastmod": "2026-12-28",
-      "hash": "33c492e36a65edcd",
+      "lastmod": "2026-12-29",
+      "hash": "bb2c8aaac7757ab2",
       "changefreq": "monthly",
       "priority": 0.6
     },
     {
       "loc": "https://hijama.site/service/bayt-wikaya-casablanca/2/",
-      "lastmod": "2026-12-28",
-      "hash": "2f4d95adea48c105",
+      "lastmod": "2026-12-29",
+      "hash": "08d55e1f848e93af",
       "changefreq": "monthly",
       "priority": 0.6
     },
     {
       "loc": "https://hijama.site/service/bayt-wikaya-casablanca/3/",
-      "lastmod": "2026-12-28",
-      "hash": "5e98b46101ac3dcc",
+      "lastmod": "2026-12-29",
+      "hash": "e3ba1880f32a963a",
       "changefreq": "monthly",
       "priority": 0.6
     },
     {
       "loc": "https://hijama.site/service/bayt-wikaya-casablanca/4/",
-      "lastmod": "2026-12-28",
-      "hash": "66bc7f8bfddb2294",
+      "lastmod": "2026-12-29",
+      "hash": "eeb1aa62ff38db2b",
       "changefreq": "monthly",
       "priority": 0.6
     },
     {
       "loc": "https://hijama.site/ville/casablanca/",
-      "lastmod": "2026-12-28",
-      "hash": "3f42834811aa4ec3",
+      "lastmod": "2026-12-29",
+      "hash": "2b1a485a36541785",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/",
-      "lastmod": "2026-12-28",
-      "hash": "a4c9774caffe9944",
+      "lastmod": "2026-12-29",
+      "hash": "e093726d09bea037",
       "changefreq": "weekly",
       "priority": 0.9
     },
     {
       "loc": "https://hijama.site/ar/ville/casablanca/",
-      "lastmod": "2026-12-28",
-      "hash": "78ef24494fade6a5",
+      "lastmod": "2026-12-29",
+      "hash": "3e13e939f39c78d2",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/rabat/",
-      "lastmod": "2026-12-28",
-      "hash": "5c8987df708e133d",
+      "lastmod": "2026-12-29",
+      "hash": "7b28b6e303a8a3be",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/sale/",
-      "lastmod": "2026-12-28",
-      "hash": "902054d863cc9418",
+      "lastmod": "2026-12-29",
+      "hash": "d0650d39017e7118",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/marrakech/",
-      "lastmod": "2026-12-28",
-      "hash": "4d21660c93c0ef89",
+      "lastmod": "2026-12-29",
+      "hash": "1ef78e27921cf527",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/fes/",
-      "lastmod": "2026-12-28",
-      "hash": "adb524b9b2590784",
+      "lastmod": "2026-12-29",
+      "hash": "96d1d1992f089046",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/tanger/",
-      "lastmod": "2026-12-28",
-      "hash": "33ca6bae2a8e2f3e",
+      "lastmod": "2026-12-29",
+      "hash": "2713d01825158d6f",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/agadir/",
-      "lastmod": "2026-12-28",
-      "hash": "1df8fb9e7020a011",
+      "lastmod": "2026-12-29",
+      "hash": "bd887a230a6e9bfd",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/meknes/",
-      "lastmod": "2026-12-28",
-      "hash": "a20cff2d2e5062f1",
+      "lastmod": "2026-12-29",
+      "hash": "8996f451b44e277c",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/oujda/",
-      "lastmod": "2026-12-28",
-      "hash": "42e9a02bde19c04b",
+      "lastmod": "2026-12-29",
+      "hash": "7d540dbb1ef5f3ad",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/kenitra/",
-      "lastmod": "2026-12-28",
-      "hash": "b3253de5315e24df",
+      "lastmod": "2026-12-29",
+      "hash": "7a1d16cd7b35e820",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/tetouan/",
-      "lastmod": "2026-12-28",
-      "hash": "1c3ab54c42aaf48d",
+      "lastmod": "2026-12-29",
+      "hash": "02beba5ed395445c",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/el-jadida/",
-      "lastmod": "2026-12-28",
-      "hash": "a49baff0fdc2be71",
+      "lastmod": "2026-12-29",
+      "hash": "c20a22f8efd54eac",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/nador/",
-      "lastmod": "2026-12-28",
-      "hash": "e2254f665085d014",
+      "lastmod": "2026-12-29",
+      "hash": "ac4580eda1c37b04",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/beni-mellal/",
-      "lastmod": "2026-12-28",
-      "hash": "3086eddb4171a584",
+      "lastmod": "2026-12-29",
+      "hash": "33c5f54cb63f1036",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/mohammedia/",
-      "lastmod": "2026-12-28",
-      "hash": "d1e02e9a2ae227e5",
+      "lastmod": "2026-12-29",
+      "hash": "8d8bbd61a94505cb",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/khouribga/",
-      "lastmod": "2026-12-28",
-      "hash": "cd02404c7bf0ce03",
+      "lastmod": "2026-12-29",
+      "hash": "7207569f1e71b133",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/safi/",
-      "lastmod": "2026-12-28",
-      "hash": "cbfa38f71d12f9a0",
+      "lastmod": "2026-12-29",
+      "hash": "94c378635afd58fc",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/settat/",
-      "lastmod": "2026-12-28",
-      "hash": "c112232a3c768e38",
+      "lastmod": "2026-12-29",
+      "hash": "ac0ca28d9c5b8f6c",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/taza/",
-      "lastmod": "2026-12-28",
-      "hash": "56cd55f55d466f13",
+      "lastmod": "2026-12-29",
+      "hash": "d30231db53242676",
       "changefreq": "monthly",
       "priority": 0.7
     },
     {
       "loc": "https://hijama.site/ar/ville/khemisset/",
-      "lastmod": "2026-12-28",
-      "hash": "d439f5d9ef3816b9",
+      "lastmod": "2026-12-29",
+      "hash": "d61af4f6f07eb9e7",
       "changefreq": "monthly",
       "priority": 0.7
     }
